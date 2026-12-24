@@ -16,7 +16,7 @@
 
 ### 編集を禁止するパス（読み取り専用）
 * `chapters/**/*.md`
-* `index.md`, `SYLLABUS.md`, `INDEX.md`, `GUIDELINE.md`, `profiles/*.md`, `_quarto.yml`
+* `index.md`, `SYLLABUS.md`, `MASTER_INDEX.md`, `GUIDELINE.md`, `profiles/*.md`, `_quarto.yml`
 
 > **原則:** 本文 `.md` や設定ファイルに誤り（タイポ、リンク切れ、記法エラー、相互参照の不整合等）を発見した場合でも、**直接書き換えてはならない**。該当ファイル・行番号・原因・修正案を最終レポートに記載して報告すること。
 

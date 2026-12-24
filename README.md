@@ -12,8 +12,8 @@ Gemini（構成・執筆）、ユーザー（レビュー・コミット）、Co
 
 | ステップ | 担当 | やること |
 |---|---|---|
-| **1. スコープ・シラバス確定** | Gemini + ユーザー | `SYLLABUS.md`・`_quarto.yml`・`INDEX.md`・`index.md` を作成してコミットする。 |
-| **2. 節の執筆（Phase 3）** | Gemini + ユーザー | 最新リポジトリを再インポートし、前提確認を経て1節＝1ファイルで執筆。本文と `INDEX.md` 更新をコミットする。 |
+| **1. スコープ・シラバス確定** | Gemini + ユーザー | `SYLLABUS.md`・`_quarto.yml`・`MASTER_INDEX.md`・`index.md` を作成してコミットする。 |
+| **2. 節の執筆（Phase 3）** | Gemini + ユーザー | 最新リポジトリを再インポートし、前提確認を経て1節＝1ファイルで執筆。本文と `MASTER_INDEX.md` 更新をコミットする。 |
 | **3. 図表生成・検証・ビルド** | Codex | ローカルで `git pull` 後、`AGENTS.md` に従って図表生成・機械的整合性チェック・`quarto render` を実行する。 |
 | **4. 確認・フィードバック** | ユーザー | `_book/index.html` で仕上がりを確認し、修正があれば Gemini または Codex に指示する。 |
 
