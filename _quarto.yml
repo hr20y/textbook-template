@@ -15,7 +15,7 @@ book:
       chapters:
         - chapters/01_chapter_slug/01_01_section_slug.md
         - chapters/01_chapter_slug/01_02_section_slug.md
-    # 以降は Phase 2（シラバス作成）で Gemini が追記する
+    # 以降は Phase 2（シラバス作成）で Antigravity が追記する
 
 format:
   html:
