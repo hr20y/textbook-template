@@ -11,25 +11,26 @@ book:
   date: today
   chapters:
     - index.md
-    - part: "第1章 {{章タイトル}}"
-      chapters:
-        - chapters/01_chapter_slug/01_01_section_slug.md
-        - chapters/01_chapter_slug/01_02_section_slug.md
-    # 以降は Phase 2（シラバス作成）で Antigravity が追記する
+    # 未執筆の章は事前登録せず、各章の執筆開始時に章親ファイルを順次追記する
+    # 例: - chapters/01_chapter_slug/01_chapter_slug.md
 
 format:
   html:
     theme:
       light: cosmo
       dark: darkly
+    css: styles.css
+    lightbox: true
     toc: true
     toc-depth: 3
     number-sections: true
+    number-depth: 2
     html-math-method: mathjax
     code-copy: true
     code-overflow: wrap
 
 crossref:
+  chapters: true
   fig-title: "図"
   tbl-title: "表"
   fig-prefix: "図"

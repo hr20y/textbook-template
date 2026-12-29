@@ -39,9 +39,9 @@
 
 ステータス凡例: `[ ]` 未執筆 / `[~]` 執筆中 / `[w]` 本文執筆済み（図表待ち） / `[x]` 完了
 
-### 第1章: {{章タイトル}}（`chapters/01_chapter_slug/`）｜章レビュー: `[ ]` 未実施
+### 第1章: {{章タイトル}}（`chapters/01_chapter_slug/01_chapter_slug.md`）｜章レビュー: `[ ]` 未実施
 
 | 節 | タイトル | ファイルパス | 学習目標・扱う内容 | ステータス |
 |---|---|---|---|---|
-| 1.1 | {{節タイトル}} | `chapters/01_chapter_slug/01_01_section_slug.md` | （この節で定義・解説する内容） | `[ ]` |
-| 1.2 | {{節タイトル}} | `chapters/01_chapter_slug/01_02_section_slug.md` | （この節で定義・解説する内容） | `[ ]` |
+| 1.1 | {{節タイトル}} | `chapters/01_chapter_slug/_01_01_section_slug.md` | （この節で定義・解説する内容） | `[ ]` |
+| 1.2 | {{節タイトル}} | `chapters/01_chapter_slug/_01_02_section_slug.md` | （この節で定義・解説する内容） | `[ ]` |
