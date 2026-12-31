@@ -2,6 +2,7 @@
 
 本ファイルは教科書全体の論理的整合性と表記統一を維持するためのマスター一覧である。
 新しい記号・定義・定理・重要用語・図表を導入した際は、必ず該当テーブルに追記する。
+なお、他教科書で既に定義・証明された事項を本書の定義一覧・定理一覧に重複登録する必要はない。他書への依存関係や前提記号の出典を記録する場合は、`scripts/validate.py` と整合するよう `[xref:書籍ID:項目ID]` 記法を使用する（他書の項目IDに `#` を付けず、他書の `.md` ファイルパスをバッククォートで記載しない）。
 
 ---
 
@@ -9,7 +10,8 @@
 
 | 記号 | 意味 | 初出ファイル・ID |
 |---|---|---|
-| （例）$V$ | 体 $K$ 上のベクトル空間 | `01_01_definition.md` (`#def-01-01-vector-space`) |
+| （例）$V$ | 体 $K$ 上のベクトル空間 | `_01_01_definition.md` (`#def-01-01-vector-space`) |
+| （例）$f: V \to W$ | 写像（前提教科書『集合と論理』の規約に準拠） | 集合と論理（`[xref:set:def-03-01-map]`） |
 
 ---
 
@@ -17,7 +19,7 @@
 
 | ID | 名称 | 掲載ファイル |
 |---|---|---|
-| （例）`#def-01-01-vector-space` | ベクトル空間 | `chapters/01_vector_space/01_01_definition.md` |
+| （例）`#def-01-01-vector-space` | ベクトル空間 | `chapters/01_vector_space/_01_01_definition.md` |
 
 ---
 
@@ -25,7 +27,7 @@
 
 | ID | 名称（概要） | 依存する主な定義・定理ID | 掲載ファイル |
 |---|---|---|---|
-| （例）`#thm-01-02-unique-zero` | 零ベクトルの唯一性 | `#def-01-01-vector-space` | `chapters/01_vector_space/01_01_definition.md` |
+| （例）`#thm-01-02-unique-zero` | 零ベクトルの唯一性 | `#def-01-01-vector-space`, `[xref:set:def-01-03-unique-existence]` | `chapters/01_vector_space/_01_01_definition.md` |
 
 ---
 
@@ -33,7 +35,7 @@
 
 | 用語（統一表記） | 簡潔な定義・表記ルール | 初出ファイル |
 |---|---|---|
-| （例）トランザクション分離レベル | 「アイソレーションレベル」ではなくこの表記で統一 | `chapters/01_tx/01_01_overview.md` |
+| （例）トランザクション分離レベル | 「アイソレーションレベル」ではなくこの表記で統一 | `chapters/01_tx/_01_01_overview.md` |
 
 ---
 
@@ -41,4 +43,4 @@
 
 | ID | キャプション | 出力パス | 掲載ファイル |
 |---|---|---|---|
-| （例）`#fig-01-02-example` | 単位正方形の線形変換 | `assets/figures/fig-01-02-example.svg` | `chapters/01_vector_space/01_02_subspace.md` |
+| （例）`#fig-01-02-example` | 単位正方形の線形変換 | `assets/figures/fig-01-02-example.svg` | `chapters/01_vector_space/_01_02_subspace.md` |
